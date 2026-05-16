@@ -1,0 +1,96 @@
+===========================================================
+PHONESET — PLAY STORE METADATA (ENGLISH)
+===========================================================
+
+APP TITLE (max 30 chars):
+PhoneSet - Anti Theft Guard
+
+SHORT DESCRIPTION (max 80 chars):
+Protect your Android with full remote control via secure web panel.
+
+-----------------------------------------------------------
+FULL DESCRIPTION (max 4000 chars):
+-----------------------------------------------------------
+🛡️ PHONESET — Complete Android Anti-Theft Protection
+
+PhoneSet is an advanced Android security application that lets you monitor and control your device from anywhere through a web-based control panel. Designed specifically to protect your device against theft and loss.
+
+🔑 KEY FEATURES
+
+📍 REAL-TIME GPS TRACKING
+• Monitor device location live on a map
+• Auto-updates every 30 seconds
+• GPS and network accuracy
+• One-click Google Maps integration
+
+📷 REMOTE CAMERA
+• Silently capture photos from front or back camera
+• Visually identify thieves
+• Auto-upload to secure cloud
+• Remote video recording
+
+💬 SMS & CONTACTS MONITORING
+• Read all SMS messages remotely via panel
+• Send SMS messages remotely
+• Access and backup all contacts
+• Delete sensitive data remotely
+
+📞 CALL LOG HISTORY
+• View all incoming, outgoing, and missed call logs
+• Delete call history entries remotely
+
+🖼️ GALLERY & FILE MANAGER
+• View and download photos/videos from gallery
+• Remote file manager browser
+• Download important files from device
+• Automatic gallery backup to cloud
+
+🔒 SECURITY CONTROLS
+• Lock device screen remotely
+• Remote vibrate/silent/ring mode control
+• Loud anti-theft alarm (siren)
+• Emergency Factory Reset (with double confirmation)
+
+🔄 AUTOMATIC BACKUP
+• Data sync every 5 minutes
+• Backup SMS, contacts, gallery, and files at once
+• Data secured in Firebase Cloud
+
+⚙️ HOW IT WORKS
+1. Install PhoneSet on the device you want to protect
+2. Login with your email and password
+3. Open the control panel in any browser
+4. Control your device from anywhere!
+
+🛡️ DATA SECURITY
+• End-to-end SSL/TLS encryption
+• Firebase Security Rules
+• Secure email authentication
+• Data accessible only by you
+
+⚠️ IMPORTANT NOTE
+This app is designed for use on devices you own. Using it to monitor someone else's device without consent is illegal.
+
+Support: support@altomedia.id
+Privacy Policy: https://altomedia.id/phoneset/privacy
+
+-----------------------------------------------------------
+CATEGORY:
+Tools / Security
+
+CONTENT RATING:
+Mature (16+) — accesses personal data, camera, microphone
+
+DEVELOPER WEBSITE:
+https://altomedia.id
+
+SUPPORT EMAIL:
+support@altomedia.id
+
+PRIVACY POLICY URL:
+https://altomedia.id/phoneset/privacy
+
+TERMS OF SERVICE URL:
+https://altomedia.id/phoneset/terms
+
+===========================================================

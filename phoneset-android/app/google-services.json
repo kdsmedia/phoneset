@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "327513974065",
+    "project_id": "altomedia-8f793",
+    "storage_bucket": "altomedia-8f793.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:327513974065:android:d5be38ffef1bbd3f91bc10",
+        "android_client_info": {
+          "package_name": "com.altomedia.phoneset"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGmV5ZIVsR38zyLCQ6dbtP1Fw9dV36qRk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

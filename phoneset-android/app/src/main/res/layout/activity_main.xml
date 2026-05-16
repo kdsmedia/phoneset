@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/purple_dark">
+
+    <!-- ── AdMob Banner (bottom) ── -->
+    <FrameLayout
+        android:id="@+id/bannerContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:background="#0d001a"
+        android:gravity="center_horizontal" />
+
+    <!-- ── Main content centered above banner ── -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/bannerContainer"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="32dp">
+
+        <ImageView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_marginBottom="16dp"
+            android:src="@mipmap/ic_launcher"
+            android:scaleType="fitCenter" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PhoneSet Aktif"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/green_accent"
+            android:gravity="center"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Anti-Theft Protection"
+            android:textSize="13sp"
+            android:textColor="#6b7280"
+            android:gravity="center"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:id="@+id/tvDeviceInfo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#9ca3af"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_marginBottom="24dp" />
+
+        <ProgressBar
+            android:id="@+id/syncProgress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:indeterminateTint="@color/green_accent"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tvSyncStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#9ca3af"
+            android:textSize="13sp"
+            android:gravity="center"
+            android:text="Menyinkronkan data..." />
+
+        <!-- KUNCI APLIKASI button -->
+        <Button
+            android:id="@+id/btnHideIcon"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginTop="36dp"
+            android:paddingHorizontal="32dp"
+            android:text="KUNCI APLIKASI"
+            android:textSize="13sp"
+            android:textColor="#e5e7eb"
+            android:textStyle="bold"
+            android:letterSpacing="0.08"
+            android:background="@drawable/btn_hide"
+            android:gravity="center" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kunci akses aplikasi ini.\nMasuk kembali untuk membuka layar utama."
+            android:textColor="#4b5563"
+            android:textSize="11sp"
+            android:gravity="center"
+            android:layout_marginTop="10dp"
+            android:lineSpacingExtra="3dp" />
+
+    </LinearLayout>
+
+</RelativeLayout>

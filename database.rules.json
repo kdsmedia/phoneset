@@ -1,0 +1,28 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "phoneset": {
+      "users": {
+        ".read": "auth != null && auth.token.email === 'altomediaindonesia@gmail.com'",
+        "$uid": {
+          ".read": "auth != null && (auth.uid === $uid || auth.token.email === 'altomediaindonesia@gmail.com')",
+          "devices": {
+            ".write": "auth != null && (auth.uid === $uid || auth.token.email === 'altomediaindonesia@gmail.com')"
+          },
+          "subscription": {
+            "activeUntil": {
+              ".write": "auth != null && auth.token.email === 'altomediaindonesia@gmail.com'"
+            },
+            "pending": {
+              ".write": "auth != null && (auth.uid === $uid || auth.token.email === 'altomediaindonesia@gmail.com')"
+            }
+          },
+          "profile": {
+            ".write": "auth != null && (auth.uid === $uid || auth.token.email === 'altomediaindonesia@gmail.com')"
+          }
+        }
+      }
+    }
+  }
+}

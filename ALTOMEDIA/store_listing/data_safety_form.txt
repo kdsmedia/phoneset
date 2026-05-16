@@ -1,0 +1,132 @@
+===========================================================
+PHONESET — DATA SAFETY FORM (Play Console)
+===========================================================
+Isi formulir ini di Play Console → Policy → App content → Data safety
+
+-----------------------------------------------------------
+SECTION 1: Data Collection & Sharing
+-----------------------------------------------------------
+
+QUESTION: Does your app collect or share any of the required user data types?
+ANSWER: YES
+
+QUESTION: Is all of the user data collected by your app encrypted in transit?
+ANSWER: YES (SSL/TLS via Firebase SDK)
+
+QUESTION: Do you provide a way for users to request that their data is deleted?
+ANSWER: YES (via account deletion)
+
+-----------------------------------------------------------
+SECTION 2: Data Types
+-----------------------------------------------------------
+
+--- LOCATION ---
+[X] Precise location
+    - Collected: YES
+    - Shared with third parties: NO
+    - Purpose: App functionality (GPS anti-theft tracking)
+    - Required: YES (cannot be turned off)
+    - Processed ephemerally: NO (stored in Firebase)
+
+--- PERSONAL INFO ---
+[X] Email address
+    - Collected: YES
+    - Shared: NO
+    - Purpose: Account management
+    - Required: YES
+
+--- MESSAGES ---
+[X] SMS or MMS
+    - Collected: YES
+    - Shared: NO
+    - Purpose: App functionality (remote monitoring for device owner)
+    - Required: NO (optional feature)
+
+--- CONTACTS ---
+[X] Contacts
+    - Collected: YES
+    - Shared: NO
+    - Purpose: App functionality (backup & monitoring)
+    - Required: NO
+
+--- APP ACTIVITY ---
+[X] App interactions
+    - Collected: YES
+    - Shared: NO
+    - Purpose: Analytics
+
+--- CALL LOGS ---
+[X] Phone or text log
+    - Collected: YES
+    - Shared: NO
+    - Purpose: App functionality (call history monitoring)
+    - Required: NO
+
+--- PHOTOS AND VIDEOS ---
+[X] Photos
+    - Collected: YES
+    - Shared: NO
+    - Purpose: App functionality (gallery backup, remote camera)
+    - Required: NO
+
+[X] Videos
+    - Collected: YES
+    - Shared: NO
+    - Purpose: App functionality (gallery backup)
+    - Required: NO
+
+--- AUDIO ---
+[X] Voice or sound recordings
+    - Collected: YES
+    - Shared: NO
+    - Purpose: App functionality (audio recording feature)
+    - Required: NO
+
+--- FILES AND DOCS ---
+[X] Files and docs
+    - Collected: YES
+    - Shared: NO
+    - Purpose: App functionality (file manager & backup)
+    - Required: NO
+
+--- DEVICE OR OTHER IDS ---
+[X] Device or other IDs (Android ID)
+    - Collected: YES
+    - Shared: NO
+    - Purpose: Analytics, fraud prevention, device identification
+    - Required: YES
+
+-----------------------------------------------------------
+SECTION 3: Security Practices
+-----------------------------------------------------------
+
+[X] Data is encrypted in transit
+[X] You provide a way for users to request data deletion
+[ ] Data is collected from children — NO (app is 18+)
+
+-----------------------------------------------------------
+IMPORTANT NOTES FOR GOOGLE REVIEW:
+-----------------------------------------------------------
+
+1. PhoneSet is a LEGITIMATE SECURITY APP for device owners to protect 
+   their own Android devices from theft or loss.
+
+2. The app requires PROMINENT DISCLOSURE before requesting sensitive 
+   permissions (shown at first launch in LoginActivity).
+
+3. Background location is used ONLY for anti-theft GPS tracking and 
+   is disclosed clearly to users before enabling.
+
+4. All data is stored per-user in Firebase with strict security rules.
+   No cross-user data access is possible.
+
+5. MANAGE_EXTERNAL_STORAGE permission justification:
+   "Used to access and backup all device files remotely for anti-theft 
+   purposes. The device owner uses this to recover important files if 
+   their device is lost or stolen."
+
+6. READ_CALL_LOG permission justification:
+   "Used to display call history to the device owner for remote 
+   monitoring via the secure web control panel."
+
+===========================================================

@@ -1,0 +1,102 @@
+===========================================================
+PHONESET — METADATA PLAY STORE (BAHASA INDONESIA)
+===========================================================
+
+NAMA APLIKASI (max 30 karakter):
+PhoneSet - Anti Theft Guard
+
+JUDUL SINGKAT (max 30 karakter):
+Keamanan & Kontrol Jarak Jauh
+
+DESKRIPSI SINGKAT (max 80 karakter):
+Lindungi Android Anda dari pencurian dengan kontrol penuh via panel web.
+
+-----------------------------------------------------------
+DESKRIPSI PANJANG (max 4000 karakter):
+-----------------------------------------------------------
+🛡️ PHONESET — Perlindungan Anti-Maling Android Terlengkap
+
+PhoneSet adalah aplikasi keamanan Android canggih yang memungkinkan Anda memantau dan mengendalikan perangkat Anda dari mana saja melalui panel kontrol berbasis web. Dirancang khusus untuk melindungi perangkat Anda dari pencurian dan kehilangan.
+
+🔑 FITUR UTAMA
+
+📍 PELACAKAN GPS REAL-TIME
+• Pantau lokasi perangkat secara langsung di peta
+• Update otomatis setiap 30 detik
+• Akurasi GPS dan jaringan
+• Tampil di Google Maps dengan satu klik
+
+📷 KAMERA JARAK JAUH
+• Ambil foto diam-diam dari kamera depan maupun belakang
+• Identifikasi pencuri secara visual
+• Upload otomatis ke cloud yang aman
+• Rekam video dari jarak jauh
+
+💬 MONITORING SMS & KONTAK
+• Baca semua pesan SMS perangkat dari panel
+• Kirim SMS dari jarak jauh
+• Akses dan backup semua kontak
+• Hapus data sensitif dari jarak jauh
+
+📞 RIWAYAT PANGGILAN
+• Lihat semua log panggilan masuk, keluar, dan tak terjawab
+• Hapus entri riwayat panggilan dari jarak jauh
+
+🖼️ GALERI & FILE MANAGER
+• Lihat dan download foto/video dari galeri
+• Browser file manager jarak jauh
+• Download file penting dari perangkat
+• Backup otomatis galeri ke cloud
+
+🔒 KONTROL KEAMANAN
+• Kunci layar perangkat dari jarak jauh
+• Mode getar/senyap/nada dering jarak jauh
+• Alarm anti-maling keras (sirene)
+• Factory Reset darurat (dengan konfirmasi ganda)
+
+🔄 BACKUP OTOMATIS
+• Sinkronisasi data setiap 5 menit
+• Backup SMS, kontak, galeri, dan file sekaligus
+• Data aman di Firebase Cloud
+
+⚙️ CARA KERJA
+1. Install PhoneSet di perangkat yang ingin dilindungi
+2. Login dengan email dan password
+3. Buka panel kontrol di browser manapun
+4. Kendalikan perangkat Anda dari mana saja!
+
+🛡️ KEAMANAN DATA
+• Enkripsi SSL/TLS end-to-end
+• Firebase Security Rules
+• Autentikasi email yang aman
+• Data hanya bisa diakses oleh Anda
+
+⚠️ CATATAN PENTING
+Aplikasi ini dirancang untuk digunakan pada perangkat milik Anda sendiri. Penggunaan untuk memantau perangkat orang lain tanpa izin adalah ilegal.
+
+Dukungan: support@altomedia.id
+Kebijakan Privasi: https://altomedia.id/phoneset/privacy
+
+-----------------------------------------------------------
+KATEGORI:
+Alat / Keamanan
+
+TAGS (untuk pencarian):
+anti theft, keamanan android, lacak hp, hilang, pencurian, remote control, monitor hp, gps tracker, phone security, find my phone, phoneset, altomedia
+
+PERINGKAT KONTEN:
+Dewasa (16+) — karena mengakses data pribadi dan penggunaan kamera
+
+WEBSITE PENGEMBANG:
+https://altomedia.id
+
+EMAIL DUKUNGAN:
+support@altomedia.id
+
+URL KEBIJAKAN PRIVASI:
+https://altomedia.id/phoneset/privacy
+
+URL SYARAT & KETENTUAN:
+https://altomedia.id/phoneset/terms
+
+===========================================================
